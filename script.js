@@ -27,14 +27,22 @@ function createCanvas(pixels = 16) {
     // aka 16x16 grid
     // should be 256 pixels
     const canvasSize = pixels ** 2;
+    const TOTAL_CONTAINER_WIDTH = 512; // Fixed width in pixels
+
+    containerDiv.style.width = `${TOTAL_CONTAINER_WIDTH}px`;
+    containerDiv.style.maxWidth = `${TOTAL_CONTAINER_WIDTH}px`;
 
     for (let index = 0; index < canvasSize; index++) {
         const pixel = document.createElement("div");
         pixel.classList.add("pixel");
-        pixel.style.border = "1px solid black";
-        // handles how many items are there per row
-        pixel.style.flexBasis = `calc(100% / ${pixels})`;
+        // pixel.style.border = "1px solid black";
 
+        // handles how many items are there per row
+        pixel.style.flexBasis = `calc(${TOTAL_CONTAINER_WIDTH}px / ${pixels})`;
+
+        const pixelSize = TOTAL_CONTAINER_WIDTH / pixels;
+        pixel.style.width = `${pixelSize}px`;
+        pixel.style.height = `${pixelSize}px`;
         containerDiv.appendChild(pixel);
     }
 
@@ -46,9 +54,6 @@ function createCanvas(pixels = 16) {
             pixel.style.backgroundColor = `${generateRandomHexColor()}`;
         });
     });
-
-    // Sets the container size based on the number of items per row
-    containerDiv.style.maxWidth = `${pixels}rem`;
 }
 
 function generateRandomHexColor() {

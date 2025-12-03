@@ -4,20 +4,19 @@ body {
     align-items: center;
     justify-content: center;
     /* height: 100vh; */
+    background-color: rgb(238, 238, 238);
 }
 
 .container {
-    max-height: auto;
     display: flex;
-    border: 5px solid black;
-    justify-content: center;
+    justify-content: flex-start;
     flex-wrap: wrap;
 }
 
 .pixel {
     display: flex;
-    width: 1rem;
-    height: auto;
+    background-color: white;
+    box-sizing: border-box;
     flex: 0 0;
     aspect-ratio: 1 / 1;
 }
