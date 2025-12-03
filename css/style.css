@@ -1,0 +1,29 @@
+/* html {
+    font-size: 62.5%;
+} */
+
+body {
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-height: auto;
+    display: flex;
+    margin: 10rem 5rem;
+    border: 1px solid red;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.pixel {
+    display: flex;
+    width: 1rem;
+    height: auto;
+    flex: 0 0;
+    /* flex-basis is handled in script.js */
+    aspect-ratio: 1 / 1;
+}
+/* .pixel:hover {
+    background-color: black;
+} */
