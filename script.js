@@ -26,9 +26,7 @@ btnNewCanvasSize.addEventListener("click", () => {
 function createCanvas(pixels = 16) {
     // aka 16x16 grid
     // should be 256 pixels
-    // const pixels = 16;
     const canvasSize = pixels ** 2;
-    // console.log(canvasSize);
 
     for (let index = 0; index < canvasSize; index++) {
         const pixel = document.createElement("div");
@@ -45,10 +43,21 @@ function createCanvas(pixels = 16) {
     // the logic for sketching onto the canvas
     pixelContainers.forEach((pixel) => {
         pixel.addEventListener("mouseover", () => {
-            pixel.style.backgroundColor = "#000";
+            pixel.style.backgroundColor = `${generateRandomHexColor()}`;
         });
     });
 
     // Sets the container size based on the number of items per row
     containerDiv.style.maxWidth = `${pixels}rem`;
+}
+
+function generateRandomHexColor() {
+    let letters = "0123456789ABCDEF";
+    let color = "#";
+
+    // this just appends letters/nums to color
+    for (let i = 0; i < 6; i++)
+        color += letters[Math.floor(Math.random() * 16)];
+
+    return color;
 }
