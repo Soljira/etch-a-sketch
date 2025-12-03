@@ -13,4 +13,4 @@ DO NOT USE CSS GRID ONLY USE FLEXBOX
     - [/] Set the fixed size of the container
     - [/] Generate squares inside that container
     - [/] Use flexbox to turn the line of square to a grid
-2. When the user hovers over a square, change the color of that square to black, and make it stay
+2. / When the user hovers over a square, change the color of that square to black, and make it stay

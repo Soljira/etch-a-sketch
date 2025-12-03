@@ -4,13 +4,21 @@
 
 body {
     display: flex;
+    flex-direction: column;
+    align-items: center;
     justify-content: center;
+    /* height: 100vh; */
 }
+
+/* .container,
+.btn-new {
+    border: 1px solid blue;
+} */
 
 .container {
     max-height: auto;
     display: flex;
-    margin: 10rem 5rem;
+    /* margin: 10rem 5rem; */
     border: 1px solid red;
     justify-content: center;
     flex-wrap: wrap;
@@ -23,6 +31,14 @@ body {
     flex: 0 0;
     /* flex-basis is handled in script.js */
     aspect-ratio: 1 / 1;
+}
+
+button {
+    /* justify-self: flex-start; */
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
 }
 /* .pixel:hover {
     background-color: black;
